@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "nama": "Kursi Futura",
+        "kategori": "Furniture",
+        "harga": 7000,
+        "stok": 500
+    },
+    {
+        "id": 2,
+        "nama": "Meja Kotak",
+        "kategori": "Furniture",
+        "harga": 25000,
+        "stok": 250
+    },
+    {
+        "id": 3,
+        "nama": "Tenda Dekorasi 4x6",
+        "kategori": "Tenda",
+        "harga": 350000,
+        "stok": 80
+    },
+    {
+        "id": 4,
+        "nama": "Speaker Aktif",
+        "kategori": "Sound System",
+        "harga": 250000,
+        "stok": 20
+    }
+]

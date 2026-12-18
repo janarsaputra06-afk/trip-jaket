@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "kode": "TRX-261117-001",
+        "pelanggan_id": 1,
+        "pelanggan_nama": "janar",
+        "peralatan_id": 3,
+        "peralatan_nama": "Tenda Dekorasi 4x6",
+        "jumlah": 5,
+        "lama": 1,
+        "tanggal_sewa": "2026-11-17",
+        "tanggal_kembali": "2026-11-18",
+        "total": 1750000,
+        "status_bayar": "Belum Lunas",
+        "status_kembali": "Belum Kembali"
+    }
+]
