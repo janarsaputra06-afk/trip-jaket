@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripJacket - Toko Jaket Petualang & Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">Trip<span>Jacket</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Produk</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>ingin menemukan gaya berpakaian mu?</h1>
+            <p>Temukan koleksi jaket terbaik hanya di tripjaket.</p>
+            <a href="#products" class="btn">Lihat Koleksi</a>
+        </div>
+    </section>
+
+    <section id="products" class="products-section container">
+        <h2>Koleksi Jaket Pilihan (20 Produk)</h2>
+        <div class="filter-container">
+            <button class="filter-btn active" onclick="filterCategory('all')">Semua</button>
+            <button class="filter-btn" onclick="filterCategory('Adventure')">Adventure</button>
+            <button class="filter-btn" onclick="filterCategory('Casual')">Casual Travel</button>
+            <button class="filter-btn" onclick="filterCategory('Winter')">Winter/Salju</button>
+        </div>
+        <div class="products-grid" id="products-grid">
+            <!-- JavaScript will render products here -->
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>Tentang TripJacket</h2>
+            <p>TripJacket menyediakan pakaian luar berkualitas tinggi yang dirancang khusus untuk kalangan anak muda, Menggunakan bahan premium dan tahan angin (windproof) untuk memastikan kenyamanan Anda di segala medan dan cuaca.</p>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will appear here -->
+        </div>
+        <div class="cart-footer">
+            <h4>Total: <span id="cart-total">Rp 0</span></h4>
+            <button class="btn checkout-btn" onclick="checkout()">Checkout (WhatsApp)</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 TripJacket. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
